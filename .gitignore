@@ -1,0 +1,11 @@
+/_build/
+/cover/
+/deps/
+/.elixir_ls/
+/.elixir-tools/
+npm-debug.log
+erl_crash.dump
+*.ez
+.DS_Store
+*.tar
+assets/node_modules/
